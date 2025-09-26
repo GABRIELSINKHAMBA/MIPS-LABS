@@ -1,0 +1,10 @@
+#ignore windows executables
+*.exe
+#ignore object files
+*.o
+*.obj
+#ignore build output folders
+build/
+output/
+#ignore vs code settings folder
+.vscode/
